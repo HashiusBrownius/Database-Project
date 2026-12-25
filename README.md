@@ -4,8 +4,6 @@ This benchmarking test compares the spatial indexing, data ingestion, and query 
 
 ## Files found in the repository 
 
-
-
 * `database project.py` — Data preprocessing script to prepare scaled POI datasets from raw GeoJSON files
 * `load_data.py` — Loads the prepared datasets and administrative boundaries into PostgreSQL/PostGIS and MongoDB and builds spatial indexes
 * `run_full_benchmark.py` — Executes spatial benchmark queries and records ingestion, indexing, and query latency metrics
