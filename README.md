@@ -18,7 +18,7 @@ This benchmarking test compares the spatial indexing, data ingestion, and query 
 ## Excluded Large / Local Files
 
 The following files are intentionally excluded from this repository:
-* `data/points_of_interest.geojson` — Excluded because it exceeds GitHub's 100 MB per-file upload limit. Place your copy of the Malaysian OpenStreetMap POI export inside `data/` before running the preprocessing script.
+* `data/points_of_interest.geojson` — Excluded because it exceeds GitHub's 100 MB per-file upload limit. Place your copy of the Malaysian OpenStreetMap POI export inside `data/` before running the preprocessing script. (https://github.com/HashiusBrownius/Database-Project/releases/download/v1.0-data/points_of_interest.geojson)
 * `prepared_data/` — Generated dataset slices (`pois_100.json`, `pois_1000.json`, `pois_10000.json`, `pois_100000.json`, `admin_boundaries.json`), which can be regenerated locally via `database project.py`.
 
 ## How to Reproduce
